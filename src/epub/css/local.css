@@ -27,3 +27,16 @@ blockquote header{
 [epub|type~="z3998:verse"] p > span + br{
 	display: none;
 }
+
+p[epub|type~="z3998:salutation"]{
+	font-variant: small-caps;
+}
+
+footer{
+	margin-top: 1em;
+	text-align: right;
+}
+
+footer p{
+	text-indent: 0;
+}
