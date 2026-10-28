@@ -45,3 +45,17 @@ footer{
 footer p{
 	text-indent: 0;
 }
+
+table{
+	margin: 1em auto;
+}
+
+td,
+th{
+	padding: .25em .5em;
+	vertical-align: top;
+}
+
+th{
+	font-variant: small-caps;
+}
