@@ -33,10 +33,13 @@
 		<dc:subject id="subject-1">England--Church history--449-1066</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85043264</meta>
-		<meta property="schema:genre">TAG</meta>
-		<meta property="schema:abstract">ABSTRACT</meta>
+		<meta property="schema:genre">Nonfiction</meta>
+		<meta property="schema:genre">Spirituality</meta>
+		<meta property="schema:abstract">Bede, an Anglo-Saxon Benedictine monk, scholar, and priest, writes one of the first surviving histories of both England and the English Church.</meta>
 		<dc:description>
-			DESCRIPTION
+			&lt;p&gt;In the &lt;i&gt;Ecclesiastical History of the English People&lt;/i&gt;, the Venerable &lt;a href="https://standardebooks.org/ebooks/bede"&gt;Bede&lt;/a&gt;, a monk, scholar, and priest (who is considered by many to be “The Father of English History”) writes one of the earliest written records of England and its history. Written in Latin as the &lt;i&gt;Historia ecclesiastica gentis Anglorum&lt;/i&gt; (this edition translated in 1907), this chronicle provides a history of Roman Britain and England from Julius Caesar through 731 AD, and includes a small “Continuation” added after Bede’s death.&lt;/p&gt;
+			&lt;p&gt;It is divided into five books, and covers Augustine’s evangelical mission, the slow growth of Christianity in various parts of England, the Council of Whitby (which joined the English Church more fully with Rome), the consecration of Theodore, the Archbishop of Canterbury (the first Archbishop whose remit covered all of England), and ends in Bede’s present day of 731 AD.&lt;/p&gt;
+			&lt;p&gt;It is one of the first manuscript histories of England in existence, and is a primary source for much information about Anglo-Saxon England.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/38326</dc:source>
